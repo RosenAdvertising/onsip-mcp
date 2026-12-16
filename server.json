@@ -1,0 +1,82 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rosenadvertising/onsip-mcp",
+  "description": "Read OnSIP call records and place calls from approved sources to permitted domains.",
+  "repository": {
+    "url": "https://github.com/RosenAdvertising/onsip-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "onsip-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ONSIP_USERNAME",
+          "description": "Portal username with call detail access",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "ONSIP_PASSWORD",
+          "description": "Portal password",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "ONSIP_ORGANIZATION_ID",
+          "description": "Organization or PBX identifier",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "ONSIP_ALLOWED_FROM_ADDRESSES",
+          "description": "Comma-separated list of approved source SIP addresses",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "ONSIP_ALLOWED_DESTINATION_DOMAINS",
+          "description": "Comma-separated list of approved destination SIP domains",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "ONSIP_MCP_TRANSPORT",
+          "description": "Transport, stdio or streamable-http",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "ONSIP_MCP_HOST",
+          "description": "Bind host for Streamable HTTP",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "PORT",
+          "description": "Port for Streamable HTTP",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "ONSIP_MCP_ALLOWED_HOSTS",
+          "description": "Allowed hosts, required off loopback",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "ONSIP_MCP_ALLOWED_ORIGINS",
+          "description": "Allowed browser origins",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

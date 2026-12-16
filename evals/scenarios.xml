@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>How many distinct call record IDs are visible from 40 inclusive through 47 exclusive?</question>
+    <answer>5</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which IDs are absent between 40 inclusive and 47 exclusive? Return ascending IDs separated by commas.</question>
+    <answer>41,45</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>For the range 40 through 46 inclusive, which record ID has the highest reported duration?</question>
+    <answer>42</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Across IDs 40 to 46 inclusive, what is the sum of reported durations in their original units? Ignore missing values.</question>
+    <answer>165</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many call records in the interval from 40 through 46 lack a duration?</question>
+    <answer>1</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which ID in the range 40 through 46 reports a zero duration?</question>
+    <answer>43</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>For the range from 40 inclusive to 47 exclusive, what is the next start ID after the first two visible records?</question>
+    <answer>43</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which call ID is last when paging from 40 inclusive to 47 exclusive with a two-record limit?</question>
+    <answer>46</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many reads are needed to finish the range from 40 inclusive to 47 exclusive with a limit of two records?</question>
+    <answer>3</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the median positive duration across records 40 to 46 inclusive, ignoring unknown values?</question>
+    <answer>45</answer>
+  </qa_pair>
+</evaluation>
